@@ -1,10 +1,10 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built: a bash script saved inside my cloned cbc-intership-security.
 
-What it printed: ...
+What it printed: that terminal outputs the symbolic permissions,numeric permission, and a login status. 
 
-What I learned: ...
+What I learned: how to secure files by controlling who can read,write, or execute them using numeric codes.
 
 ![output](output_day1.png)
 
