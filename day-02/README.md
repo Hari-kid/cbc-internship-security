@@ -1,10 +1,10 @@
 # Day 2: Networks: IP, ports, services
 
-What I built: ...
+What I built: a basic python TCP port scanner paired with self-conatined test environment
 
-What it printed: ...
+What it printed: it check the 9 common ports , open 8000, 8080 
 
-What I learned: ...
+What I learned: how to network services listen on specific numbered (ports) on computer, such as port 80 for HTTP or 22 for SSH
 
 ![output](output_day2.png)
 
