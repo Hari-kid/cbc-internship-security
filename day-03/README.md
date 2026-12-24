@@ -1,10 +1,10 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: lightweight web scripted audit script that inspects  how a web server configures its HTTP response headers
 
-What it printed: ...
+What it printed:200 OK status, two default Flask headers, and all 5  missing security headers 
 
-What I learned: ...
+What I learned: HTTP response headers,default frameworks are insecure out of the box
 
 ![output](output_day3.png)
 
