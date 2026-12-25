@@ -1,10 +1,10 @@
 # Day 4: Passwords and hashing
 
-What I built: ...
+What I built: a python script containing hash -_password() and check_password() function to generate and validate salted password hashes
 
-What it printed: ...
+What it printed: the stores hash length (97 characters), confirmation that identical password , password verfication result(true or false)
 
-What I learned: ...
+What I learned: how to securely hash a password using PBKDF2-HMAC-SHA256 with unqiue random salts and constant-time comparison
 
 ![output](output_day4.png)
 
