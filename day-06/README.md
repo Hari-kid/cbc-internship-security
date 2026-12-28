@@ -1,10 +1,10 @@
 # Day 6: OWASP Top 10 and your lab
 
-What I built: ...
+What I built: Python script that uses Flask's built test_client() to safely send simulayed HTTP get requesrts to your local practice-app wthout needing to run live external server.
 
-What it printed: ...
+What it printed: Outputs the HTTP status code for each route alongside its mapped security risk, followed by a note on source-code vulnerabilities.
 
-What I learned: ...
+What I learned: How to systematically inventory wen application endpoints (like /login, /search, /comments) and categories them by most likely vulnerablities before starting penetration testing.
 
 ![output](output_day6.png)
 
