@@ -1,10 +1,11 @@
 # Day 7: SQL injection and the fix
 
-What I built: ...
+What I built: sets up in a memory SQLite database with a user table (admin and asha) and compares a vulnerable login function (login_bad) againt a secure, parameterizes login function (login_good).
 
-What it printed: ...
+What it printed:  Normal logins returning ('asha',), while the ' -- attack bypassed the vulnerable function to return ('admin',) but failed (None) against the fixed code.
 
-What I learned: ...
+What I learned: how SQL injection bypasses authentication directly into queries (f-strings), and how parameterized queires prevents it by treating input strictly as data.
+
 
 ![output](output_day7.png)
 
