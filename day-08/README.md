@@ -1,10 +1,10 @@
 # Day 8: XSS and output escaping
 
-What I built: ...
+What I built: A Python script (day-08/xss.py) that compares unescaped user input against sanitized output using Python's html.escape() function.
 
-What it printed: ...
+What it printed: The raw HTML containing an active <script> tag (True for execution), the neutralized HTML with safe &lt;script&gt; entities (False for execution), and a recommended CSP security header.
 
-What I learned: ...
+What I learned: How Cross-Site Scripting (XSS) injects malicious scripts into web pages and how HTML escaping plus a Content-Security-Policy (CSP) header prevent browsers from executing them.
 
 ![output](output_day8.png)
 
