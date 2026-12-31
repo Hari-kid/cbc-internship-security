@@ -1,10 +1,10 @@
 # Day 9: Log analysis: spot a brute force
 
-What I built: ...
+What I built: a Python log-analysis script using regular expressions and Counter to parse SSH authentication logs (data/auth.log) and flag IP addresses attempting brute-force attacks.
 
-What it printed: ...
+What it printed:  It outputs a summary of total log lines alongside failed and successful login counts, followed by a table ranking IPs by failed attempts with an <-- ALERT: possible brute force warning next to suspicious addresses.
 
-What I learned: ...
+What I learned: how to detect brute-force login attempts by extracting IP addresses from log files and distinguishing attackers from forgetful users by checking if failed logins exceed a threshold (LIMIT = 5) and outnumber successful logins.
 
 ![output](output_day9.png)
 
