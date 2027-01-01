@@ -1,10 +1,10 @@
 # Day 10: Secrets on GitHub
 
-What I built: ...
+What I built: A regex-based secret scanner script in Python (secret_scan.py) that searches .py files for exposed keys, tokens, and passwords alongside dummy test files.
 
-What it printed: ...
+What it printed: A report listing the exact file paths and line numbers of the detected dummy secrets (Password in code on line 2 and AWS access key on line 3 of settings.py), followed by the total count (Findings: 2) and remediation steps.
 
-What I learned: ...
+What I learned: A regex-based secret scanner script in Python (secret_scan.py) that searches .py files for exposed keys, tokens, and passwords alongside dummy test files.
 
 ![output](output_day10.png)
 
